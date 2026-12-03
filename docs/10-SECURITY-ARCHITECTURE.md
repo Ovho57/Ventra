@@ -283,7 +283,7 @@ VENTRA will use **combined approval**:
 
 - A designated security lead reviews and approves technical security changes.
 - The founder approves major security policies, risk acceptance and business-level security decisions.
-- High-impact changes should have documented rationale, review and rollback plans.
+- Particularly sensitive or high-impact changes require both security-lead review and founder approval, with documented rationale and rollback plans.
 - No individual should be able to silently bypass controls or erase the evidence of privileged actions.
 
 As the organization grows, responsibilities should be assigned to named roles with appropriate competence and independence.
