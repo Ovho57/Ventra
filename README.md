@@ -2,54 +2,64 @@
 
 **One platform. Complete business control.**
 
-VENTRA is a business management platform in development, with the goal of helping small businesses organise their everyday operations in one connected workspace.
+VENTRA is an international-ready commerce and business platform in active development. It is being built to help customers discover businesses and products while giving businesses one connected place to present products, publish updates and manage orders.
 
 ## Project status
 
-**Current stage:** Product planning and documentation
+**Current stage:** V1 application foundation
 
-VENTRA is being designed management-first. The initial customer segment, detailed requirements, architecture, and launch model are still being researched and defined.
+The first customer-facing interface is now in the repository. It includes a responsive discovery page, sample products, category filtering, product search, saved-product interaction, a demo shopping-bag counter and a region selector.
 
-## Product direction
+These are early frontend demonstrations. Accounts, real business data, checkout, payments, order processing and administration are not connected yet.
 
-The planned product will explore tools for:
+## V1 development direction
 
-- **Dashboard** — an overview of important business activity.
-- **Orders** — creating and tracking customer orders.
-- **Inventory** — managing products, supplies, and stock levels.
-- **Sales and expenses** — recording money received and business spending.
-- **Customers** — maintaining customer details and order history.
-- **Reports** — reviewing business activity and performance.
+The first working release is being developed in stages:
 
-These are proposed modules, not claims that the features are already implemented.
+- Customer discovery, feed, storefronts, product pages, cart and order experience.
+- Business workspace for products, updates and order management.
+- Platform administration and moderation tools.
+- Shared identity, permissions, database, file storage and notifications.
+- A private, access-controlled VENTRA HQ workspace.
+
+Payments will remain simulated until an approved payment provider is integrated and verified. International shipping, wallet services and advanced enterprise operations are later phases.
+
+## Technology
+
+- Next.js
+- React
+- TypeScript
+- CSS
+- PostgreSQL and managed authentication/storage will be introduced as the backend is built.
+
+## Run locally
+
+Requirements: Node.js 20.9 or newer and npm.
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
 
 ## Product principles
 
-- Keep everyday workflows simple.
-- Avoid entering the same information repeatedly.
-- Protect each business's data from other businesses.
-- Make records traceable and support reliable backups.
-- Design for mobile and desktop use.
-- Validate features with real users before expanding.
+- Make everyday tasks clear and straightforward.
+- Design mobile-first and support desktop.
+- Keep business data separated and access-controlled.
+- Show accurate prices, availability and fulfilment information.
+- Build in tested stages instead of pretending unfinished features are complete.
+- Keep the architecture ready to grow without making the first release unnecessarily complicated.
 
 ## Documentation
 
-Product decisions and technical plans will be maintained in the [docs](docs/) directory as the project develops.
-
-## Development approach
-
-VENTRA will be built incrementally:
-
-1. Research users and validate the problem.
-2. Define product requirements and user workflows.
-3. Design the interface and system architecture.
-4. Build and test a focused first version.
-5. Gather feedback and improve the product.
+Product and technical decisions are maintained in the [docs](docs/) directory.
 
 ## Important note
 
-VENTRA is an early-stage project. Features, pricing, availability, and launch plans may change as research and development progress.
+VENTRA is under active development. Sample products and business updates shown in the current interface are demonstration content, not live merchant listings. Features, supported countries, pricing and launch plans may change as the product is tested.
 
 ---
 
-*This repository contains the evolving documentation and source code for VENTRA.*
+*Built incrementally. Improved continuously.*
