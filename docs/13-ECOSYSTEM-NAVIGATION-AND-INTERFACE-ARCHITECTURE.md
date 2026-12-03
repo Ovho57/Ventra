@@ -351,3 +351,18 @@ The following should be completed near launch, not invented during early design:
 The VENTRA Ecosystem will use one consistent visual language with separate, role-appropriate navigation for the public website, Customer, Business, Administration and HQ workspaces. Desktop workspaces use a collapsible sidebar; mobile workspaces use focused bottom navigation and a More area. The approved dashboard image remains the primary visual reference. The interface is designed to be friendly, accessible, mobile-first and straightforward for nontechnical users.
 
 **Important:** This is the approved planning direction. Features described here remain planned until implemented, reviewed and tested.
+
+## International region-aware experience
+
+VENTRA is designed for an international audience. The customer experience must not assume that every user lives in Ghana or uses Ghana-specific address formats.
+
+- During customer onboarding, ask the user to choose a country and, where applicable, a state, province, region or equivalent first-level area. City or locality may be selected as an additional preference.
+- Use country-aware location labels and address fields. Do not force a region field where a country does not use one.
+- Let customers change their shopping location later from the location selector, without changing their account identity or saved delivery addresses.
+- Use the selected shopping location to prioritise relevant businesses, products, feed posts, delivery options and collection locations.
+- Provide a clear location selector and explain when changing it affects discovery results.
+- Keep location preference separate from delivery address. A customer can browse one region while choosing a different saved delivery destination at checkout.
+- Offer a broader discovery view so customers can explore businesses outside their selected area. Clearly identify items that cannot be delivered to their current destination.
+- Do not use precise device location without permission. Manual country/region selection must always be available.
+
+The initial experience should be region-aware and local-first, while the platform's data model, country configuration and interface remain international-ready.
