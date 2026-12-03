@@ -280,3 +280,35 @@ The experience is ready for implementation review when:
 - All protected changes are enforced server-side and auditable.
 
 **Implementation status:** Planned only. These designs and behaviours must be built, tested and reviewed before being described as available to customers.
+
+## 13. International region-aware discovery
+
+VENTRA is intended for international use. Storefront, product and Feed experiences must not assume the customer is in Ghana or that all markets use the same address structure.
+
+- Customers choose a country and, where applicable, a state, province, region or equivalent area during onboarding.
+- They may optionally choose a city or locality to make discovery more relevant.
+- The selected shopping region prioritises nearby/relevant businesses, products and Feed posts.
+- Customers can change the region later from a visible location selector.
+- Customers can explore beyond their selected region, but delivery eligibility must be stated clearly on product pages and at checkout.
+- Country-specific address fields and labels are required. GhanaPost GPS or similar country-specific location codes must be optional and shown only where relevant.
+- The selected shopping region is not the customer's delivery address. Customers may browse one region and choose a different saved delivery address at checkout.
+- Do not request precise device location without permission; manual location selection must remain available.
+
+## 14. Initial shipping scope
+
+International shipping is not required for the initial release. The first release should show products and businesses according to the customer's selected region while only offering fulfilment methods and destinations that VENTRA and the seller have actually enabled.
+
+A seller may configure service coverage for a locality, city, multiple regions or a whole country, subject to available operations. A product can remain discoverable outside that coverage, but it must be marked as unavailable for delivery to the selected destination or show a supported alternative such as collection.
+
+Do not promise cross-border delivery or present international shipping prices until carrier integrations, customs and duties, taxes, payment settlement, returns, customer support and legal requirements for the route are ready. Keep the architecture extensible so international shipping can be added later without redesigning customer accounts or product pages.
+
+## 15. Region-aware experience acceptance criteria
+
+- Customer onboarding captures country and relevant administrative area using country-aware fields.
+- Customer can change shopping region without creating a new account.
+- Explore and Feed prioritise the selected region.
+- Broader discovery is possible and does not imply delivery eligibility.
+- Storefronts and product pages explain seller coverage and available fulfilment.
+- Checkout only offers enabled delivery and collection methods.
+- Delivery address remains separate from shopping-region preference.
+- No international shipping promise appears until the relevant route is operationally enabled.
