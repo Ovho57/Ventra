@@ -54,13 +54,14 @@ The public website introduces VENTRA and helps visitors discover businesses or b
 
 ### Primary navigation
 
-1. **Home** — what VENTRA is and its main benefits.
-2. **Discover** — browse products and participating businesses.
-3. **For Businesses** — explain business tools, storefronts and getting started.
-4. **About** — company and product information.
-5. **Help** — public help centre and common questions.
-6. **Sign in** — existing account access.
-7. **Get started** — registration and onboarding.
+1. **Home** — explain VENTRA and its main benefits.
+2. **Explore businesses** — browse participating companies.
+3. **Explore products** — discover products and categories.
+4. **Feed** — public business updates and product announcements.
+5. **For Businesses** — explain storefronts, selling and management tools.
+6. **About** — company and product information.
+7. **Help** — public help centre.
+8. **Sign in** and **Get started** — account access and registration.
 
 On smaller screens, use a compact header with a clear menu control and a prominent sign-in/get-started action.
 
@@ -83,13 +84,14 @@ The Customer workspace is for discovering businesses and products, placing order
 
 ### Desktop navigation
 
-1. **Home** — personalised overview, recently viewed items and relevant discovery.
-2. **Discover** — browse businesses, categories and products.
-3. **Search** — search products and businesses with useful filters.
+1. **Home** — personalised discovery and recently viewed content.
+2. **Explore** — browse and search businesses, categories and products.
+3. **Feed** — updates from followed and relevant businesses.
 4. **Saved** — saved products and businesses.
-5. **Cart** — review items before checkout.
-6. **Orders** — current and previous orders, status and receipts.
-7. **Account** — profile, addresses, preferences, notifications and security.
+5. **Orders** — current and previous orders, fulfilment status and receipts.
+6. **Account** — profile, delivery addresses, preferences, notifications and security.
+
+Keep the cart accessible from the header and checkout flow, with an item count. The Feed is for business product launches, announcements, promotions and updates; posts may link directly to product pages.
 
 ### Customer account areas
 
@@ -108,12 +110,12 @@ A future VENTRA Wallet may appear in this workspace only after the necessary leg
 
 Use five persistent bottom-navigation destinations:
 - Home
-- Discover
+- Explore
+- Feed
 - Saved
-- Orders
 - Account
 
-Keep the cart visible as a clearly marked header action with an item count. Search should be prominent on Home and Discover. Less frequently used account settings belong inside Account.
+Keep the cart visible as a clearly marked header action with an item count, and make Orders easy to reach from Home and Account. Search should be prominent on Home and Explore.
 
 ## 5. VENTRA Business workspace
 
@@ -121,17 +123,16 @@ The Business workspace helps owners and their teams manage day-to-day operations
 
 ### Desktop primary navigation
 
-1. **Dashboard** — business overview and shortcuts.
-2. **Orders** — create, review, fulfil and track orders.
-3. **Products & Inventory** — products, variants, stock levels and stock movements.
-4. **Customers** — customer profiles, history and balances.
-5. **Sales & Expenses** — sales records, expenses and financial activity.
-6. **Suppliers** — supplier records and purchasing workflows.
-7. **Deliveries** — fulfilment, dispatch and delivery tracking.
-8. **Reports** — operational and financial reports.
-9. **Branches & Warehouses** — locations, stock locations and consolidated views.
-10. **Team** — members, invitations, roles and permissions.
-11. **Settings** — business profile, preferences, taxes and integrations.
+1. **Overview** — key business activity and next actions.
+2. **Storefront** — public business profile, branding and customer-facing information.
+3. **Products** — product catalogue, variants, prices and inventory.
+4. **Feed** — publish product launches, promotions, photos, videos and company updates.
+5. **Orders** — review and fulfil customer orders.
+6. **Customers** — customer relationships and order history.
+7. **Insights** — sales, product and storefront performance.
+8. **More** — finances, suppliers, deliveries, branches, warehouses, team, reports and settings.
+
+Keep advanced tools organised inside More and show only the features each user is authorised to access.
 
 The business switcher should remain easy to find for people who belong to multiple businesses. A branch/location filter should appear only where it is relevant and should clearly show the active scope.
 
@@ -151,13 +152,13 @@ Do not show fabricated metrics. New or empty businesses should receive helpful s
 ### Mobile navigation
 
 Use five bottom destinations:
-- Home
-- Orders
+- Overview
 - Products
-- Customers
+- Feed
+- Orders
 - More
 
-The **More** area contains Sales & Expenses, Suppliers, Deliveries, Reports, Branches & Warehouses, Team and Settings. Context-sensitive quick actions should remain easy to reach without covering important content.
+The **More** area contains Storefront, Customers, Insights, finances, suppliers, deliveries, branches, warehouses, team and settings. Keep quick actions easy to reach without covering content.
 
 ### Role-aware experience
 
