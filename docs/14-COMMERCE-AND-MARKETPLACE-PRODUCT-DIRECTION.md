@@ -281,3 +281,36 @@ Payments should initially use supported payment providers. VENTRA must not repre
 - Multi-seller checkout is not promised until payment settlement and fulfilment separation are ready.
 
 **Implementation status:** These are product and architecture decisions, not claims that the features have been built. Each workflow must be implemented, tested and reviewed before release.
+
+## 14. International availability and phased fulfilment
+
+VENTRA is an international platform by product direction. Ghana is an example launch market, not a permanent geographic limit. Country selection, location preferences, business profiles, catalogues and address structures must support multiple countries.
+
+### 14.1 Customer shopping region
+
+- During account onboarding, customers select their country and, where applicable, state/province/region and optionally city/locality.
+- Customers can change their shopping region at any time.
+- The selected region personalises discovery, Explore, Feed and storefront recommendations.
+- The shopping region is a discovery preference, not proof of residence and not a delivery address.
+- Customers can browse beyond their selected region, but VENTRA must clearly show whether a seller serves their chosen delivery destination.
+- Location fields and address labels must be country-aware rather than hard-coded to Ghana.
+
+### 14.2 Initial shipping scope
+
+International shipping does not need to be enabled in the first release. The initial release should support region-aware discovery and seller-configured fulfilment within the markets and service areas VENTRA has actually enabled. A business may serve one city, several regions, an entire country or other supported areas, depending on its operational capability.
+
+Do not advertise cross-border delivery, calculate international shipping, collect customs duties or promise international delivery until carrier, tax, customs, returns, payment, currency, legal and operational arrangements have been designed and tested for the relevant routes.
+
+### 14.3 Availability and checkout rules
+
+- Product visibility and delivery eligibility are different concepts. A customer may discover a product that is not deliverable to their current destination.
+- Show seller service coverage and fulfilment methods clearly on product pages and at checkout.
+- Only offer delivery or collection methods configured and supported by the seller and enabled by VENTRA.
+- If a product is outside the customer's delivery area, explain this and show a supported alternative if one exists.
+- Keep collection locations distinct from delivery addresses.
+- For physical goods, require a delivery destination unless the customer chooses a supported pickup/collection option or an explicitly seller-arranged method.
+- Digital products and services that do not require physical fulfilment must not be forced to collect a physical address.
+
+### 14.4 International readiness without premature launch promises
+
+Design for country-specific address formats, currencies, time zones, languages, taxes, business verification requirements and payment-provider availability. Enable each market only after local operational, legal, payment, tax, privacy and customer-support requirements are reviewed. Do not imply every country or payment method is available at launch.
